@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Mohamad Irfan Fadhlurrahman and I'm a Fullstack Developer & machine Learning, from Indonesia</h2>
+<h2 align="left">Hi 👋! My name is Mohamad Irfan Fadhlurrahman and I'm a Fullstack Developer & AI Engineer, from Indonesia</h2>
 
 ###
 
